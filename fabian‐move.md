@@ -36,15 +36,15 @@ mm_client.authenticate("USER","PASSWORD")
 nr_obs = 10000
 # Create a DataFrame
 df = pd.DataFrame({
-    "inc": [1.1 + i * 0.01 for i in range(nr_obs)],
-    "faminc": [1.1 + i * 0.01 for i in range(nr_obs)],
-    "capinc": [1.1 + i * 0.01 for i in range(nr_obs)],
-    "age": [30 + i for i in range(nr_obs)],
-    "inc_par": [0.9 for i in range(nr_obs)],
-    "price_par": [0.8 for i in range(nr_obs)],
-    "worky": [0.7 for i in range(nr_obs)],
-    "mfrent": [0.6 for i in range(nr_obs)],
-    "mfbrf": [0.5 for i in range(nr_obs)]
+    "income": [50000 + i * 100 for i in range(nr_obs)],
+    "capital_income": [5000 + i * 10 for i in range(nr_obs)],
+    "working_years": [0 + i * 0.001 for i in range(nr_obs)],
+    "age": [18 + i * 0.001 for i in range(nr_obs)],
+    "parent_income": [100000 + i * 200 for i in range(nr_obs)],
+    "ownership_type": ['coop' for i in range(nr_obs)],
+    "household_size": [0 + i * 0.001 for i in range(nr_obs)],
+    "longitude": [i for i in range(57, 60, 3 / nr_obs)],
+    "latitude": [i for i in range(12, 18, 6 / nr_obs)]
 })
 
 
