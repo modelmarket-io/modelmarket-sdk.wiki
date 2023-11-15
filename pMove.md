@@ -5,7 +5,7 @@
 | ------------- | ------------- | ------------- | ------------- |
 | income | int | 450000 | Yearly gross income
 | capital_income | int | 50000 | Yealy capital income
-| last_moved | int | 10 | Number of years with employment income
+| last_moved | int | 10 | Number of years living in current home
 | ownership_type | string | 'rental' | Ownership type of current home. Accepted values are 'owned', 'coop', 'rental'.
 | age | int | 25 | Age of individual in full years
 | gender | int | 1 | Binary indicator, 0 = male, 1 = female
