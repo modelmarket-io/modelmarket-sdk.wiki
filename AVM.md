@@ -44,7 +44,7 @@ df = pd.DataFrame({
 # Perform inference and get the predicted class
 df['avm'] = mm_client.models(df, 
                  provider="fabian", 
-                 model_name="arm")
+                 model_name="avm")
 
 
 # Print the predicted probability of moving
