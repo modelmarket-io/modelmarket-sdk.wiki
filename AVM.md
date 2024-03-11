@@ -48,5 +48,5 @@ df['avm'] = mm_client.models(df,
 
 
 # Print the predicted probability of moving
-print("Predicted Value of Home:", df['ave'][:10])
+print("Predicted Value of Home:", df['predictions'][:10])
 ```
