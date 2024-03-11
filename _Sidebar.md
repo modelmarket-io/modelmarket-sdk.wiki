@@ -2,7 +2,7 @@
   - Quick Start
 
 - **Models**
-  - AVM
+  - [Automated valuation model](avm)
 
 - **Code Samples**
   - Snippets & Templates
