@@ -1,10 +1,18 @@
-* [Getting Started](getting-started)
-  * [Deploy](deploy)
-  * [Use](use)
-* [API Reference](api-reference)
-* [Code Samples](code-samples)
-* [Tutorials](tutorials)
-* [FAQs](faq)
-* [Community](community)
-* [Contribution Guidelines](contribution-guidelines)
-* [Contact Support](contact-support)
+- **Getting Started**
+  - Quick Start
+
+- **Models**
+  - AVM
+
+- **Code Samples**
+  - Snippets & Templates
+
+- **Tutorials**
+  - Beginner Tutorials
+
+- **FAQs**
+  - General Questions
+
+- **Support**
+  - Contact Support
+
