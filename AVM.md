@@ -43,7 +43,7 @@ df = pd.DataFrame({
 
 # Perform inference and get the predicted class
 df['avm'] = mm_client.models(df, 
-                 provider="fabian", 
+                 provider="realai", 
                  model_name="avm")
 
 
