@@ -42,6 +42,14 @@ df = pd.DataFrame({
 
 
 # Perform inference and get the predicted class
+import modelmarket as mm
+import pandas as pd
+
+mm_client = mm.Client()
+# Login
+mm_client.authenticate("USER","PASSWORD")
+
+# Perform inference and get the predicted value
 df['avm'] = mm_client.models(df, 
                  provider="realai", 
                  model_name="avm")
@@ -49,4 +57,23 @@ df['avm'] = mm_client.models(df,
 
 # Print the predicted probability of moving
 print("Predicted Value of Home:", df['predictions'][:10])
+```
+
+## Raw version
+```bash
+curl --location 'https://api.modelmarket.io/v1/models/normal/realai/avm' \
+--header 'Content-Type: application/json' \
+--header 'Authorization: Bearer <ACCESS_TOKEN>' \
+--data '{"property_sub_type":"SingleFamilyResidence",
+      "living_area":150.0,
+      "lot_size_area":32,
+      "secondary_area":null,
+      "rooms_total":3,
+      "purchase_contract_date":"2022-04-01",
+      "latitude":59.405589084302875,
+      "longitude":18.32353631202982,
+      "occupant_type":"Owner",
+      "association_fee":null,
+      "year_built":1992}'
+
 ```
