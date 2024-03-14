@@ -11,8 +11,8 @@
 | rooms_total | int | 4 | Number of rooms in home
 | association_fee | int | 3500 | Monthly co-operation member fee
 | year_built | int | 1950 | Building construction year
-| latitude | decimal | 33.81209 | Latitude of current residence
-| longitude | decimal | -117.91896 | Longitude of current residence
+| latitude | decimal | 59.405589 | Latitude of current residence
+| longitude | decimal | 18.323536 | Longitude of current residence
 
 
 # Model Usage
