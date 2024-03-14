@@ -25,38 +25,26 @@ mm_client = mm.Client()
 # Login
 mm_client.authenticate("USER","PASSWORD")
 
-
-# Create a DataFrame
-df = pd.DataFrame({
-    "property_sub_type": ['SingleFamilyResidence'],
-    "occupant_type": ['Owner'],
-    "living_area": [140],
-    "lot_size_area": [800],
-    "secondary_area": [50],
-    "rooms_total": [6],
-    "association_fee": [None],
-    "year_built": [1930],
-    "longitude": [59.846345],
-    "latitude": [17.626405]
-})
-
-
-# Perform inference and get the predicted class
-import modelmarket as mm
-import pandas as pd
-
-mm_client = mm.Client()
-# Login
-mm_client.authenticate("USER","PASSWORD")
-
 # Perform inference and get the predicted value
-df['avm'] = mm_client.models(df, 
-                 provider="realai", 
-                 model_name="avm")
+result = mm_client.models(input_features={
+					  "property_sub_type": "SingleFamilyResidence",
+					  "living_area": 150,
+					  "lot_size_area": 32,
+					  "secondary_area": None,
+					  "rooms_total": 3,
+					  "purchase_contract_date": "2022-04-01",
+					  "latitude": 59.405589084302875,
+					  "longitude": 18.32353631202982,
+					  "occupant_type": "Owner",
+					  "association_fee": None,
+					  "year_built": 1992
+				   }, 
+				   provider="realai",
+				   model_name="avm")
 
 
 # Print the predicted probability of moving
-print("Predicted Value of Home:", df['predictions'][:10])
+print("Predicted Value of Home:", result['pred'])
 ```
 
 ## Raw version
