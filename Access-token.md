@@ -1,5 +1,3 @@
-# Access token
-
 ### SDK
 ```python
 import modelmarket as mm
