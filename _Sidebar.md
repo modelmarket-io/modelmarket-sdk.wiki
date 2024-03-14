@@ -1,5 +1,5 @@
 - **Getting Started**
-  - [access token](quick-start)
+  - [access token](access-token)
 
 - **Models**
   - [Automated valuation model](avm)
