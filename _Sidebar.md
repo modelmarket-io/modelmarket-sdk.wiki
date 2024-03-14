@@ -2,5 +2,5 @@
   - [access token](access-token)
 
 - **Models**
-  - [Automated valuation model](avm)
+  - [Automated valuation model (AVM)](avm)
 
