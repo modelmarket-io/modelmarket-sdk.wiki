@@ -12,7 +12,7 @@ print(mm_client.access_token)
 
 ### Raw
 ```bash
-curl --location 'https://api.modelmarket.io/oauth/token' \
+curl --location POST 'https://api.modelmarket.io/oauth/token' \
 --header 'Content-Type: application/json' \
 --data '{"username":<USERNAME>,
 "password":<PASSWORD>}'
