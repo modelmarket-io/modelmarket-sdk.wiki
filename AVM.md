@@ -54,7 +54,7 @@ print("Predicted Value of Home:", result['pred'])
 
 ## Raw version
 ```bash
-curl --location 'https://api.modelmarket.io/v1/models/normal/realai/avm' \
+curl --location --request POST  'https://api.modelmarket.io/v1/models/normal/realai/avm' \
 --header 'Content-Type: application/json' \
 --header 'Authorization: Bearer <ACCESS_TOKEN>' \
 --data '{"property_sub_type":"SingleFamilyResidence",
