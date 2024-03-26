@@ -4,4 +4,4 @@
 - **Models**
   - [Automated valuation model](avm)
   - [pMove](pMove)
-
+  - [geocode](geocode)
