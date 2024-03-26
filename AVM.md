@@ -3,7 +3,7 @@
 
 Provider: [Real AI Sweden](https://github.com/RealAISwe)
 
-## Field list
+## Input features
 | Field name  | Type | Example | Description |
 | ------------- | ------------- | ------------- | ------------- |
 | property_sub_type | string | 'SingleFamilyResidence' | Building structure type of home. Accepted values are 'SingleFamilyResidence', 'Apartment', 'Townhouse', 'Duplex', 'Terraced', 'Cabin', 'Farm'
