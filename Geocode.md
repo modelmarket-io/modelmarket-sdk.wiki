@@ -22,7 +22,7 @@ mm_client.authenticate("USER","PASSWORD")
 coordinates = mm_client.models(input_features={
 					  "address": "Stortorget 9, 211 22 Malmö, Sweden"
 				   }, 
-				   provider="ModelMarket",
+				   provider="modelmarket",
 				   model_name="geocode")
 
 
@@ -33,7 +33,7 @@ print("Longitude:", coordinates['longitude'])
 
 ## Raw version
 ```bash
-curl --location --request POST  'https://api.modelmarket.io/v1/models/geocode/modelmarket' \
+curl --location --request POST  'https://api.modelmarket.io/v1/models/modelmarket/geocode' \
 --header 'Content-Type: application/json' \
 --header 'Authorization: Bearer <ACCESS_TOKEN>' \
 --data-raw '{"address": "Stortorget 9, 211 22 Malmö, Sweden"}'
