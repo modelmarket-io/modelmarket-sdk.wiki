@@ -5,7 +5,7 @@ Provider: [ModelMarket](https://modelmarket.io)
 ## Input features
 | Field name  | Type | Example | Description |
 | ------------- | ------------- | ------------- | ------------- |
-| address | string | 'Stortorget 9, 211 22 Malmö, Sweden' | Full address of the location for which coordinates are needed.
+| address | string | 'Stortorget 9, 211 22 Malmö' | Full address of the location for which coordinates are needed.
 
 # Model Usage
 
@@ -20,7 +20,7 @@ mm_client.authenticate("USER","PASSWORD")
 
 # Perform geocoding and get coordinates
 coordinates = mm_client.models(input_features={
-					  "address": "Stortorget 9, 211 22 Malmö, Sweden"
+					  "address": "Stortorget 9, 211 22 Malmö"
 				   }, 
 				   provider="modelmarket",
 				   model_name="geocode")
@@ -36,5 +36,5 @@ print("Longitude:", coordinates['longitude'])
 curl --location --request POST  'https://api.modelmarket.io/v1/models/modelmarket/geocode' \
 --header 'Content-Type: application/json' \
 --header 'Authorization: Bearer <ACCESS_TOKEN>' \
---data-raw '{"address": "Stortorget 9, 211 22 Malmö, Sweden"}'
+--data-raw '{"address": "Stortorget 9, 211 22 Malmö"}'
 ```
