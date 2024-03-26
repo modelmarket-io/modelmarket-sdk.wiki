@@ -5,7 +5,7 @@ Provider: [ModelMarket](https://modelmarket.io)
 ## Input features
 | Field name  | Type | Example | Description |
 | ------------- | ------------- | ------------- | ------------- |
-| address | string | 'Stortorget 9, 211 22 Malmö' | Full address of the location for which coordinates are needed.
+| address | string | Stortorget 9, 211 22 Malmö | Full address of the location for which coordinates are needed.
 
 # Model Usage
 
