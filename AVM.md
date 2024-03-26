@@ -1,22 +1,11 @@
 # Description
 
-
-Provider: [Real AI Sweden](https://github.com/RealAISwe)
+Provider: [ModelMarket](https://modelmarket.io)
 
 ## Input features
 | Field name  | Type | Example | Description |
 | ------------- | ------------- | ------------- | ------------- |
-| property_sub_type | string | 'SingleFamilyResidence' | Building structure type of home. Accepted values are 'SingleFamilyResidence', 'Apartment', 'Townhouse', 'Duplex', 'Terraced', 'Cabin', 'Farm'
-| occupant_type | string | 'Owner' | Ownership type of home. Accepted values are 'Owner', 'TenantOwnership', 'Lease'
-| living_area | int | 75 | Living area of home in square meters
-| lot_size_area | int | 1000 | Lot area in square meters
-| secondary_area | int | 40 | Secondary area of home in square meters
-| rooms_total | int | 4 | Number of rooms in home
-| association_fee | int | 3500 | Monthly co-operation member fee
-| year_built | int | 1950 | Building construction year
-| latitude | decimal | 59.405589 | Latitude of current residence
-| longitude | decimal | 18.323536 | Longitude of current residence
-
+| address | string | 'Stortorget 9, 211 22 Malmö, Sweden' | Full address of the location for which coordinates are needed.
 
 # Model Usage
 
@@ -24,49 +13,27 @@ Provider: [Real AI Sweden](https://github.com/RealAISwe)
 
 ```python
 import modelmarket as mm
-import pandas as pd
 
 mm_client = mm.Client()
 # Login
 mm_client.authenticate("USER","PASSWORD")
 
-# Perform inference and get the predicted value
-result = mm_client.models(input_features={
-					  "property_sub_type": "SingleFamilyResidence",
-					  "living_area": 150,
-					  "lot_size_area": 32,
-					  "secondary_area": None,
-					  "rooms_total": 3,
-					  "purchase_contract_date": "2022-04-01",
-					  "latitude": 59.405589084302875,
-					  "longitude": 18.32353631202982,
-					  "occupant_type": "Owner",
-					  "association_fee": None,
-					  "year_built": 1992
+# Perform geocoding and get coordinates
+coordinates = mm_client.models(input_features={
+					  "address": "Stortorget 9, 211 22 Malmö, Sweden"
 				   }, 
-				   provider="realai",
-				   model_name="avm")
+				   provider="ModelMarket",
+				   model_name="geocoder")
 
 
-# Print the predicted probability of moving
-print("Predicted Value of Home:", result['pred'])
+
+print("Latitude:", coordinates['latitude'],"Longitude:", coordinates['longitude'])
 ```
 
 ## Raw version
 ```bash
-curl --location --request POST  'https://api.modelmarket.io/v1/models/normal/realai/avm' \
+curl --location --request POST  'https://api.modelmarket.io/v1/models/geocoder/modelmarket' \
 --header 'Content-Type: application/json' \
 --header 'Authorization: Bearer <ACCESS_TOKEN>' \
---data '{"property_sub_type":"SingleFamilyResidence",
-      "living_area":150.0,
-      "lot_size_area":32,
-      "secondary_area":null,
-      "rooms_total":3,
-      "purchase_contract_date":"2022-04-01",
-      "latitude":59.405589084302875,
-      "longitude":18.32353631202982,
-      "occupant_type":"Owner",
-      "association_fee":null,
-      "year_built":1992}'
-
+--data-raw '{"address": "Stortorget 9, 211 22 Malmö, Sweden"}'
 ```
