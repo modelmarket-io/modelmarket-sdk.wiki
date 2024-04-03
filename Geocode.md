@@ -75,7 +75,7 @@ print("Longitude:", coordinates['longitude'])
 
 ## Raw version
 ```bash
-curl --location --request POST  'https://api.modelmarket.io/v1/models/modelmarket/geocode' \
+curl --location --request POST  'https://api.modelmarket.io/v1/models/normal/modelmarket/geocode' \
 --header 'Content-Type: application/json' \
 --header 'Authorization: Bearer <ACCESS_TOKEN>' \
 --data-raw '{"address": "Stortorget 9, 211 22 Malmö"}'
