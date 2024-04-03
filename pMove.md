@@ -11,7 +11,7 @@
 | gender | int | 1 | Binary indicator, 0 = male, 1 = female
 | latitude | decimal | 33.81209 | Latitude of current residence (optional to DeSO)
 | longitude | decimal | -117.91896 | Longitude of current residence (optional to DeSO)
-| deso | string | '0380C1610' | DeSO area of current residence (optional to coordinates)
+| deso | string | '0380C1610' | DeSO area code of current residence (optional to coordinates)
 | kids_0_3 | int | 2 | Number of kids in household ages 0-3 years
 | kids_4_6 | int | 1 | Number of kids in household ages 4-6 years
 | kids_7_10 | int | 0 | Number of kids in household ages 7-10 years
