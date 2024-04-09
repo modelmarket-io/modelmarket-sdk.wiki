@@ -16,7 +16,10 @@ Provider: [Real AI Sweden](https://github.com/RealAISwe)
 | year_built | int | 1950 | Building construction year
 | latitude | decimal | 59.405589 | Latitude of current residence
 | longitude | decimal | 18.323536 | Longitude of current residence
+| purchase_contract_date | string | 2024-01-14 | Purchase contract date
 
+### purchase_contract_date
+The `purchase_contract_date` is designated as the date on which the valuation occurs. By default, if this date is not specified, it will automatically be set to the current day.
 
 # Model Usage
 
